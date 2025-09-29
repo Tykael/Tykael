@@ -3,7 +3,7 @@
 </p align="center">
 <img src="https://res.cloudinary.com/fithub-dev/image/upload/v1759167662/a-pixel-art-banner-design-for-github-sho_VgWaBMQ6RGSo2kVL9eJBdA_U3lNTOT6Sc-5829vRs55fw_yoctxf.jpg" />
 
-<!-- <p align="center">
+<p align="center">
   Soy un profesional en formación como Fullstack Developer, motivado por el aprendizaje constante y el desafío de crecer en una de las carreras con mayor proyección y demanda global. Considero al desarrollo de software como la carrera del futuro, capaz de abrir oportunidades laborales en entornos diversos y altamente competitivos.
 
 Durante mi trayectoria he adquirido habilidades clave como la gestión de equipos, organización, comunicación efectiva, adaptabilidad, atención al detalle y resolución de problemas en entornos dinámicos. Estas competencias me permiten complementar mi formación técnica en Node.js, TypeScript, React, NestJS, Express y PostgreSQL, aportando una visión integral y orientada a resultados en proyectos de tecnología.
@@ -11,7 +11,7 @@ Durante mi trayectoria he adquirido habilidades clave como la gestión de equipo
 Mi objetivo es seguir evolucionando en el área de desarrollo, aplicando tanto mis conocimientos técnicos como mis aptitudes personales para integrarme en equipos de trabajo colaborativos, generar soluciones innovadoras y contribuir al crecimiento de empresas en el mundo digital.
 
 Estoy abierto a nuevas oportunidades, puedes contactarme a través de LinkedIn o al correo kamisama656@gmail.com
-</p>   -->
+</p>
 
 <h2 align="center">Technology Stack</h2>
 
